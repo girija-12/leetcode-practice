@@ -1,8 +1,6 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         n=len(s)
-        if n==0:
-            return n
         l=0
         seen=set()
         best=0
